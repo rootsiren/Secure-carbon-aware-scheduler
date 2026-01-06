@@ -1,0 +1,25 @@
+{
+  "nodes": [
+    {
+      "id": "node-us-ca-1",
+      "name": "California Live Node",
+      "region": "us-california",
+      "security_level": "high",
+      "live_data": true
+    },
+    {
+      "id": "node-eu-de-1",
+      "name": "Germany Simulated Node",
+      "region": "eu-germany",
+      "security_level": "medium",
+      "live_data": false
+    },
+    {
+      "id": "node-asia-in-1",
+      "name": "India Simulated Node",
+      "region": "asia-india",
+      "security_level": "low",
+      "live_data": false
+    }
+  ]
+}

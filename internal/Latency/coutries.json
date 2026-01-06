@@ -1,0 +1,12 @@
+[
+  {"country_code": "US", "country_name": "United States", "lat": 39.8283, "lng": -98.5795},
+  {"country_code": "DE", "country_name": "Germany", "lat": 51.1657, "lng": 10.4515},
+  {"country_code": "IN", "country_name": "India", "lat": 20.5937, "lng": 78.9629},
+  {"country_code": "JP", "country_name": "Japan", "lat": 36.2048, "lng": 138.2529},
+  {"country_code": "FR", "country_name": "France", "lat": 46.2276, "lng": 2.2137},
+  {"country_code": "BR", "country_name": "Brazil", "lat": -14.2350, "lng": -51.9253},
+  {"country_code": "CA", "country_name": "Canada", "lat": 56.1304, "lng": -106.3468},
+  {"country_code": "UK", "country_name": "United Kingdom", "lat": 55.3781, "lng": -3.4360},
+  {"country_code": "AU", "country_name": "Australia", "lat": -25.2744, "lng": 133.7751},
+  {"country_code": "SG", "country_name": "Singapore", "lat": 1.3521, "lng": 103.8198}
+]

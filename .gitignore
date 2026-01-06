@@ -1,0 +1,8 @@
+bin/ 
+*.exe 
+*.log 
+.idea/ 
+.vscode/ 
+configs/live-api.yaml 
+data/live_validation.log 
+*.env 
